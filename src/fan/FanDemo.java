@@ -53,6 +53,15 @@ public class FanDemo {
                     running = false;
                     System.out.println("Shutting down the application.");
                 }
+                case 6 -> {
+                    int countOffFansOn = 0;
+                    for(Fan fan : fanArrayList){
+                        if (fan.isSwitchedOn() == true) {
+                            countOffFansOn++;
+                        }
+                    }
+                    System.out.println("no. of fans switched on status");
+                }
             }
         }
 
